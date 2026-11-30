@@ -1,293 +1,446 @@
 
 <div align="center">
 
-<img src="02_01_Vista_isometrica.png" width="520" alt="Diseño isométrico de MEKO">
+# ✦ M E K O ✦
 
-# M E K O
-### INTERACTIVE ROBOT · TACTILE SENSING
+### INTERACTIVE ROBOTICS · TACTILE SENSING · HUMAN-ROBOT INTERACTION
 
-**Un toque. Una reacción. Una conexión.**
+<h3>UN TOQUE. UNA REACCIÓN. UNA CONEXIÓN.</h3>
 
-Un prototipo de robótica interactiva que explora nuevas formas de comunicación entre humanos y máquinas mediante sensores táctiles, expresión visual y retroalimentación sonora.
+**Redefiniendo la interacción entre humanos y tecnología.**
 
-<br>
-
-![Project](https://img.shields.io/badge/PROJECT-ROBOTICS-8B5CF6?style=for-the-badge)
-![HRI](https://img.shields.io/badge/FOCUS-HUMAN--ROBOT%20INTERACTION-06B6D4?style=for-the-badge)
-![Expo](https://img.shields.io/badge/EXPO-IBERO%202026-EC4899?style=for-the-badge)
-![License](https://img.shields.io/badge/LICENSE-MIT-22C55E?style=for-the-badge)
+Un prototipo de robótica interactiva diseñado para explorar nuevas formas de comunicación mediante el contacto físico, la expresión visual y la retroalimentación auditiva.
 
 <br>
 
-[ DESCRIPCIÓN ](#-sobre-meko) ·
-[ FUNCIONAMIENTO ](#-cómo-funciona) ·
-[ DISEÑO ](#-diseño-y-fabricación) ·
-[ DOCUMENTACIÓN ](#-documentación) ·
-[ EQUIPO ](#-equipo)
+![Robotics](https://img.shields.io/badge/ROBOTICS-INTERACTIVE-8B5CF6?style=for-the-badge)
+![Technology](https://img.shields.io/badge/TECHNOLOGY-TACTILE%20SENSING-06B6D4?style=for-the-badge)
+![HRI](https://img.shields.io/badge/FOCUS-HUMAN--ROBOT%20INTERACTION-EC4899?style=for-the-badge)
+![Expo](https://img.shields.io/badge/EXPO-IBERO%202026-22C55E?style=for-the-badge)
 
-</div>
+<br>
+
+[ ACERCA DEL PROYECTO ](#-01--introducción) ·
+[ OBJETIVOS ](#-02--objetivos-del-proyecto) ·
+[ FUNCIONAMIENTO ](#-04--arquitectura-de-interacción) ·
+[ DISEÑO ](#-06--diseño-y-fabricación) ·
+[ DOCUMENTACIÓN ](#-10--documentación-del-proyecto)
+
+<br>
 
 ---
 
-<div align="center">
-
-## 01 / PROJECT OVERVIEW
-
-### No es solamente un robot. Es una experiencia de interacción.
+### ENGINEERING · CREATIVITY · INTERACTION
 
 </div>
 
-## 🟣 Sobre MEKO
+# 01 / INTRODUCCIÓN
 
-**MEKO** es un prototipo de robot interactivo con sensores táctiles, desarrollado para explorar el potencial de la interacción humano-robot (*Human-Robot Interaction — HRI*).
+## ¿Qué es MEKO?
 
-El proyecto parte de una idea sencilla: transformar el contacto físico en una experiencia de comunicación entre una persona y un dispositivo robótico.
+**MEKO** es un proyecto de robótica interactiva que busca explorar nuevas posibilidades de interacción entre las personas y los dispositivos tecnológicos a través del contacto físico.
 
-Mediante la detección del tacto, MEKO busca generar respuestas expresivas que combinan elementos visuales y auditivos, creando una interacción más cercana, dinámica e intuitiva.
+El proyecto consiste en el desarrollo de un prototipo robótico capaz de detectar estímulos táctiles y generar respuestas mediante diferentes recursos de expresión, como animaciones en una pantalla OLED, señales luminosas y estímulos sonoros.
 
-Su diseño integra una estructura física fabricada mediante impresión 3D y corte láser, junto con una propuesta electrónica enfocada en la detección de estímulos y la expresión de estados de ánimo.
+La propuesta parte de una idea fundamental: la tecnología no tiene que limitarse a recibir instrucciones y ejecutar acciones; también puede ofrecer experiencias de interacción más intuitivas, dinámicas y expresivas.
 
-> **OUR VISION**
+A partir de esta idea, MEKO integra elementos de diseño mecánico, fabricación digital, electrónica y programación para desarrollar una experiencia en la que el contacto humano se convierte en el punto de partida de una respuesta del sistema.
+
+Más allá de su funcionamiento electrónico, MEKO representa una exploración de la interacción humano-robot (*Human-Robot Interaction*, HRI), un campo que estudia las formas en que las personas y los sistemas robóticos pueden comunicarse, colaborar e interactuar.
+
+> **OUR CONCEPT**
 >
-> Explorar cómo la tecnología puede ir más allá de ejecutar instrucciones y convertirse en un medio de interacción, expresión y acompañamiento.
+> Transformar un estímulo físico en una experiencia interactiva, combinando ingeniería, tecnología y expresión.
 
 ---
 
-## 🎯 02 / THE PROBLEM
+# 02 / OBJETIVOS DEL PROYECTO
 
-### ¿Qué buscamos resolver?
+## Objetivo general
 
-La interacción con muchos dispositivos tecnológicos se limita a comandos, botones y respuestas funcionales.
+Diseñar y desarrollar un prototipo de robot interactivo que permita explorar nuevas formas de interacción humano-robot mediante la detección del contacto físico y la generación de respuestas visuales y auditivas.
 
-MEKO explora una alternativa: una interacción más intuitiva basada en el contacto físico y en respuestas expresivas.
+## Objetivos específicos
 
-El proyecto aborda la falta de experiencias lúdicas de interacción y acompañamiento emocional accesibles mediante prototipos robóticos que respondan al tacto humano.
+- Implementar un sistema de detección táctil que permita identificar el contacto de una persona con el prototipo.
+- Integrar una pantalla OLED para representar expresiones visuales mediante elementos gráficos.
+- Incorporar señales luminosas mediante LEDs para complementar las respuestas del robot.
+- Utilizar un zumbador como medio de retroalimentación sonora.
+- Diseñar una estructura física que permita integrar y proteger los componentes electrónicos.
+- Aplicar procesos de fabricación digital para materializar el diseño del prototipo.
+- Explorar la relación entre la interacción física, la comunicación tecnológica y la experiencia del usuario.
 
-### 👥 Usuarios objetivo
+## Propósito
 
-- Público general.
-- Niños interesados en experiencias tecnológicas.
-- Entusiastas de la robótica educativa.
-- Personas interesadas en nuevas formas de interacción humano-robot.
+MEKO busca demostrar cómo la integración de diferentes disciplinas de la ingeniería puede dar lugar a un sistema interactivo que vaya más allá de una respuesta funcional convencional.
 
-### 💡 Objetivo del proyecto
-
-Diseñar y desarrollar un prototipo robótico capaz de reconocer el contacto humano y comunicar diferentes estados de ánimo mediante estímulos visuales y auditivos.
+Su propósito es desarrollar una experiencia tecnológica en la que las personas puedan establecer una interacción sencilla y directa con un dispositivo robótico.
 
 ---
 
-## ⚡ 03 / HOW IT WORKS
+# 03 / PROBLEMÁTICA Y JUSTIFICACIÓN
 
-### SENSE. PROCESS. RESPOND.
+## ¿Por qué desarrollar MEKO?
 
-La propuesta de interacción de MEKO se basa en tres etapas principales:
+Gran parte de la interacción cotidiana con los dispositivos tecnológicos ocurre mediante botones, pantallas táctiles, comandos o instrucciones previamente establecidas.
 
-<div align="center">
+Aunque estos mecanismos son funcionales, también existe la posibilidad de explorar interfaces que permitan una interacción más intuitiva mediante estímulos físicos y respuestas expresivas.
 
-| 01 · SENSE | 02 · PROCESS | 03 · RESPOND |
-|:---:|:---:|:---:|
-| Detectar el contacto humano | Interpretar la interacción | Comunicar una respuesta |
-| 👆 | ⚙️ | 🤖 |
+En este contexto, MEKO surge como una propuesta experimental que busca integrar el contacto humano con diferentes mecanismos de respuesta tecnológica.
 
-</div>
+El proyecto explora cómo elementos relativamente sencillos, como sensores táctiles, pantallas, luces y sonidos, pueden combinarse para crear una experiencia de interacción más dinámica.
 
-### Sistema de interacción
+## Justificación
 
-| Elemento | Función |
-|:---|:---|
-| Sensor táctil | Detectar el contacto físico. |
-| Pantalla OLED | Representar los ojos y expresiones del robot. |
-| LEDs | Complementar visualmente los cambios de estado. |
-| Zumbador | Generar respuestas sonoras. |
+El desarrollo de MEKO permite aplicar conocimientos de distintas áreas de la ingeniería, especialmente:
 
-### Diagrama conceptual
+- **Electrónica:** integración de sensores y dispositivos de salida.
+- **Programación:** procesamiento de entradas y generación de respuestas.
+- **Diseño mecánico:** desarrollo de una estructura física funcional.
+- **Fabricación digital:** materialización de piezas mediante tecnologías de manufactura.
+- **Interacción humano-robot:** diseño de una experiencia centrada en la relación entre el usuario y el sistema.
+
+De esta manera, el proyecto funciona como una oportunidad para experimentar con la integración de hardware, software y diseño en un mismo prototipo.
+
+## Usuarios objetivo
+
+La experiencia de MEKO está orientada principalmente a:
+
+- Público interesado en la tecnología y la innovación.
+- Niños y jóvenes interesados en la robótica.
+- Personas interesadas en experiencias tecnológicas interactivas.
+- Entornos educativos y demostrativos.
+- Entusiastas del diseño y desarrollo de prototipos robóticos.
+
+---
+
+# 04 / ARQUITECTURA DE INTERACCIÓN
+
+## ¿Cómo funciona MEKO?
+
+El principio de funcionamiento de MEKO se basa en la relación entre una entrada física, el procesamiento de dicha entrada y la generación de una respuesta perceptible para el usuario.
+
+El sistema contempla tres etapas fundamentales:
+
+### 01 — SENSING / DETECCIÓN
+
+El proceso comienza cuando una persona establece contacto físico con alguna de las superficies habilitadas para la interacción.
+
+Los sensores táctiles permiten identificar este estímulo y transmitir la información correspondiente al sistema electrónico.
+
+### 02 — PROCESSING / PROCESAMIENTO
+
+Una vez detectada la interacción, el sistema procesa la información recibida para determinar la respuesta correspondiente.
+
+Esta etapa representa la conexión entre los estímulos físicos y el comportamiento programado del robot.
+
+### 03 — FEEDBACK / RESPUESTA
+
+Finalmente, MEKO comunica su respuesta mediante diferentes elementos:
+
+- Expresiones visuales en la pantalla OLED.
+- Señales luminosas mediante LEDs.
+- Respuestas auditivas mediante un zumbador.
+
+La combinación de estos recursos permite representar diferentes estados de interacción.
+
+## Diagrama general del sistema
 
 ```mermaid
 flowchart TD
-    A([PERSONA]) --> B[Contacto físico]
-    B --> C[Sensor táctil]
-    C --> D[Interpretación de interacción]
-    D --> E[Respuesta de MEKO]
+    A([USUARIO]) --> B[Contacto físico]
+    B --> C[Detección táctil]
+    C --> D[Procesamiento electrónico]
+    D --> E[Generación de respuesta]
 
     E --> F[Pantalla OLED]
-    E --> G[Luces LED]
+    E --> G[Indicadores LED]
     E --> H[Zumbador]
 
-    F --> I((Experiencia interactiva))
+    F --> I([EXPERIENCIA INTERACTIVA])
     G --> I
     H --> I
 
     style A fill:#8B5CF6,color:#fff,stroke:#8B5CF6
-    style E fill:#06B6D4,color:#001018,stroke:#06B6D4
+    style D fill:#06B6D4,color:#001018,stroke:#06B6D4
     style I fill:#8B5CF6,color:#fff,stroke:#8B5CF6
 ```
 
-*El diagrama representa el comportamiento conceptual propuesto para el prototipo.*
+*Representación conceptual del flujo de interacción del prototipo.*
 
 ---
 
-## 🧠 04 / DESIGN & ENGINEERING
+# 05 / COMPONENTES Y TECNOLOGÍAS
 
-### Diseño pensado para integrar tecnología y experiencia
+## Integración tecnológica
 
-La estructura de MEKO fue concebida para alojar sus componentes electrónicos y dar forma a una interfaz física con la que las personas puedan interactuar.
+MEKO contempla la integración de diferentes elementos electrónicos y físicos para construir un sistema capaz de detectar estímulos y generar respuestas.
 
-El desarrollo contempla dos procesos principales de fabricación:
-
-<div align="center">
-
-### FABRICACIÓN DIGITAL
-
-</div>
-
-| Proceso | Aplicación |
+| COMPONENTE | FUNCIÓN DENTRO DEL PROYECTO |
 |:---|:---|
-| 🖨️ Impresión 3D | Fabricación del cuerpo y la cabeza. |
-| ✂️ Corte láser | Fabricación de la caja de la base. |
+| Sensores táctiles | Detección del contacto físico. |
+| Pantalla OLED | Representación de ojos y expresiones digitales. |
+| LEDs | Retroalimentación visual. |
+| Zumbador | Retroalimentación auditiva. |
+| Estructura impresa en 3D | Soporte físico del prototipo. |
+| Base fabricada mediante corte láser | Integración de la estructura inferior. |
 
-### Galería de diseño
+### Sistemas principales
 
-<div align="center">
+**INPUT — Sistema de entrada**
 
-**01 — VISTA ISOMÉTRICA**
+Encargado de recibir los estímulos físicos generados por la interacción del usuario.
 
-<img src="02_01_Vista_isometrica.png" width="85%" alt="Vista isométrica del diseño MEKO">
+**PROCESSING — Sistema de procesamiento**
 
-*Diseño general del prototipo.*
+Encargado de interpretar las entradas y gestionar las respuestas del prototipo.
 
-<br><br>
+**OUTPUT — Sistema de salida**
 
-**02 — VISTA EXPLOSIONADA**
+Encargado de comunicar las respuestas mediante estímulos visuales y auditivos.
 
-<img src="02_05_Vista_explosionada.png" width="85%" alt="Vista explosionada del diseño MEKO">
-
-*Distribución y composición de las piezas del diseño.*
-
-<br><br>
-
-**03 — EVIDENCIA DEL DESARROLLO**
-
-<img src="Captura%20de%20pantalla%202026-11-24%20081121.png" width="85%" alt="Evidencia del desarrollo de MEKO">
-
-*Registro visual del proyecto.*
-
-</div>
+> La arquitectura presentada describe la función de los elementos contemplados en el proyecto; no constituye un diagrama eléctrico de conexiones.
 
 ---
 
-## 🚀 05 / PROJECT FEATURES
+# 06 / DISEÑO Y FABRICACIÓN
 
-### ¿Qué hace especial a MEKO?
+## Diseño mecánico
 
-- **Tactile Interaction:** detección del contacto humano mediante sensores táctiles.
-- **Digital Expressions:** representación de expresiones mediante una pantalla OLED.
-- **Visual Feedback:** uso de LEDs para complementar los estados del robot.
-- **Sound Feedback:** respuestas auditivas mediante un zumbador.
-- **Digital Manufacturing:** integración de impresión 3D y corte láser.
-- **Human-Robot Interaction:** exploración de experiencias de interacción más intuitivas.
+El diseño físico de MEKO constituye una parte fundamental del proyecto, ya que representa la interfaz mediante la cual el usuario establece contacto con el sistema electrónico.
+
+La estructura contempla una configuración compuesta por cuerpo, cabeza y base, considerando la distribución de los elementos necesarios para la interacción.
+
+El diseño busca integrar funcionalidad y presentación visual, manteniendo una estructura que permita alojar los componentes electrónicos y facilitar la experiencia de uso.
+
+## Procesos de fabricación digital
+
+Para materializar el diseño del prototipo se consideran diferentes procesos de fabricación:
+
+### Impresión 3D
+
+Se utiliza para la fabricación del cuerpo y la cabeza del robot.
+
+Este proceso permite desarrollar geometrías personalizadas y adaptar las dimensiones de las piezas a las necesidades del diseño.
+
+### Corte láser
+
+Se contempla para la fabricación de la caja de la base.
+
+Permite obtener piezas mediante cortes precisos y desarrollar una estructura destinada a integrar los elementos del proyecto.
+
+## Galería de diseño
+
+### 01 — Vista isométrica
+
+![Vista isométrica de MEKO](02_01_Vista_isometrica.png)
+
+*Representación general del diseño tridimensional del prototipo.*
+
+### 02 — Vista explosionada
+
+![Vista explosionada de MEKO](02_05_Vista_explosionada.png)
+
+*Distribución de los elementos que conforman la estructura del robot.*
 
 ---
 
-## 🏗️ 06 / DEVELOPMENT SCOPE
+# 07 / EXPERIENCIA DE USUARIO
 
-### Nivel de desarrollo
+## Una interacción basada en el contacto
 
-<details>
-<summary><strong>Diseño mecánico y fabricación</strong></summary>
+Uno de los elementos centrales de MEKO es la experiencia que se busca generar durante la interacción con el usuario.
 
-Desarrollo de la estructura física del robot mediante herramientas de fabricación digital, considerando el cuerpo, la cabeza y la base.
+A diferencia de una interfaz convencional basada exclusivamente en comandos, el prototipo propone utilizar el contacto físico como punto de partida para generar respuestas perceptibles.
 
-</details>
+La experiencia se apoya en tres mecanismos complementarios:
 
-<details>
-<summary><strong>Interacción electrónica</strong></summary>
+### VISUAL FEEDBACK
 
-Propuesta de integración de sensores táctiles, pantalla OLED, LEDs y zumbador para generar respuestas ante el contacto humano.
+La pantalla OLED permite representar expresiones mediante elementos gráficos, principalmente ojos digitales, que funcionan como parte de la identidad visual del robot.
 
-</details>
+### LIGHT FEEDBACK
 
-<details>
-<summary><strong>Experiencia de usuario</strong></summary>
+Los LEDs complementan la comunicación visual del sistema mediante señales luminosas.
 
-Diseño de una interacción sencilla, intuitiva y accesible para los usuarios objetivo.
+### AUDIO FEEDBACK
 
-</details>
+El zumbador incorpora una dimensión auditiva a la experiencia, permitiendo complementar las respuestas del prototipo.
+
+## Diseño centrado en la interacción
+
+La propuesta considera los siguientes principios:
+
+- **Intuitividad:** permitir que el usuario comprenda la interacción mediante acciones físicas sencillas.
+- **Expresividad:** utilizar diferentes medios de respuesta para comunicar estados.
+- **Accesibilidad:** explorar una experiencia que no dependa exclusivamente de instrucciones escritas.
+- **Interactividad:** generar una relación dinámica entre el usuario y el dispositivo.
 
 ---
 
-## 📚 07 / DOCUMENTATION
+# 08 / ALCANCE Y DESARROLLO DEL PROTOTIPO
 
-### Documentación del proyecto
+## Desarrollo multidisciplinario
 
-Los siguientes recursos forman parte de la documentación académica y técnica de MEKO.
+MEKO integra diferentes áreas de conocimiento que trabajan en conjunto para construir una solución tecnológica.
 
-| Recurso | Descripción |
+| ÁREA | APLICACIÓN |
 |:---|:---|
-| 📄 [Póster del proyecto](MEKO_Poster_60x90_cm.pdf) | Presentación visual del proyecto. |
-| 📘 [Resumen del proyecto](MEKO_Resumen_Expo_IBERO_2026_Corregido-v3.pages) | Documento de presentación y descripción. |
-| 📐 [Diseño isométrico](02_01_Vista_isometrica.png) | Vista general de la estructura. |
-| 🧩 [Diseño explosionado](02_05_Vista_explosionada.png) | Representación de las piezas. |
-| ⚖️ [Licencia](LICENSE) | Condiciones de uso del repositorio. |
+| Diseño CAD | Modelado de la estructura física. |
+| Manufactura digital | Impresión 3D y corte láser. |
+| Electrónica | Integración de sensores y dispositivos de salida. |
+| Programación | Gestión de entradas y respuestas. |
+| Diseño de interacción | Desarrollo de la experiencia del usuario. |
+
+## Alcance del proyecto
+
+El alcance contempla el desarrollo de un prototipo funcional de interacción táctil y expresiva, así como el diseño de su estructura física y la documentación de sus características principales.
+
+El proyecto también representa una base para futuras mejoras y ampliaciones relacionadas con la interacción humano-robot.
+
+## Posibles líneas de evolución
+
+Como oportunidades de desarrollo futuro se identifican:
+
+- Ampliación de los patrones de interacción.
+- Incorporación de nuevas expresiones visuales.
+- Desarrollo de respuestas más variadas.
+- Integración de sensores adicionales.
+- Optimización de la estructura física.
+- Exploración de nuevas formas de comunicación entre el robot y el usuario.
+
+Estas posibilidades representan líneas de trabajo futuras y no características que se consideren implementadas actualmente.
 
 ---
 
-## 🎓 08 / PROJECT INFORMATION
+# 09 / IDENTIDAD DEL PROYECTO
 
-<div align="center">
+## MEKO — More than technology
 
-| CATEGORY | INFORMATION |
+MEKO representa una exploración de las posibilidades que surgen cuando la ingeniería se combina con el diseño y la experiencia humana.
+
+Su identidad se construye alrededor de tres conceptos:
+
+**TECHNOLOGY**
+
+La integración de componentes electrónicos, sensores y sistemas de respuesta.
+
+**INTERACTION**
+
+La relación entre el usuario y el prototipo mediante el contacto físico.
+
+**EXPRESSION**
+
+La utilización de elementos visuales y auditivos como medios de comunicación.
+
+La combinación de estos conceptos define la esencia del proyecto: desarrollar una experiencia tecnológica que pueda percibirse, explorarse e interpretarse mediante la interacción.
+
+---
+
+# 10 / DOCUMENTACIÓN DEL PROYECTO
+
+## Recursos y archivos
+
+Este repositorio contiene material relacionado con el desarrollo, diseño y presentación de MEKO.
+
+| ARCHIVO | DESCRIPCIÓN |
 |:---|:---|
-| **Project name** | MEKO |
-| **Project type** | Interactive Robotics |
-| **Main focus** | Human-Robot Interaction (HRI) |
-| **Academic event** | Expo IBERO · Autumn 2026 |
-| **Course** | Proyecto de Ingeniería I |
-| **Development level** | Hard Mode |
-| **Manufacturing** | 3D Printing & Laser Cutting |
+| `02_01_Vista_isometrica.png` | Representación isométrica del diseño. |
+| `02_05_Vista_explosionada.png` | Representación explosionada de la estructura. |
+| `MEKO_Poster_60x90_cm.pdf` | Póster de presentación del proyecto. |
+| `MEKO_Resumen_Expo_IBERO_2026_Corregido-v3.pages` | Documento de resumen del proyecto. |
+| `LICENSE` | Archivo de licencia del repositorio. |
 
-</div>
+### Estructura del repositorio
 
----
+```text
+MEKO-Robot-interactivo-con-sensores-tactiles/
+│
+├── licencias_expo/
+│
+├── 02_01_Vista_isometrica.png
+├── 02_05_Vista_explosionada.png
+│
+├── MEKO_Poster_60x90_cm.pdf
+├── MEKO_Resumen_Expo_IBERO_2026_Corregido-v3.pages
+│
+├── LICENSE
+└── README.md
+```
 
-## 👩‍💻 09 / THE TEAM
-
-### Behind MEKO
-
-Este proyecto es resultado del trabajo colaborativo de un equipo de estudiantes interesados en la ingeniería, la tecnología y el desarrollo de soluciones interactivas.
-
-<div align="center">
-
-| DEVELOPMENT TEAM |
-|:---:|
-| **Daniela Toríz García** |
-| **Abril Pérez Martínez** |
-| **Andrés Mejia Gutiérrez** |
-
-*Proyecto académico · Expo IBERO Otoño 2026*
-
-</div>
+*La estructura corresponde a los recursos de documentación y diseño contemplados en el repositorio.*
 
 ---
 
-## 🤖 10 / USE OF ARTIFICIAL INTELLIGENCE
+# 11 / CONTEXTO ACADÉMICO
 
-### Transparencia y herramientas de apoyo
+## Expo IBERO · Otoño 2026
 
-Durante el desarrollo de la documentación se utilizó ChatGPT como herramienta de apoyo para:
+MEKO forma parte de un proyecto académico desarrollado en el contexto de la materia **Proyecto de Ingeniería I**, con el propósito de aplicar conocimientos de ingeniería al diseño y desarrollo de un prototipo tecnológico.
 
-- Estructurar la redacción inicial del README.
-- Organizar y mejorar la presentación de la documentación.
-- Validar la sintaxis y el formato del archivo Markdown.
+El proyecto permite integrar diferentes etapas del proceso de ingeniería:
 
-La conceptualización, el desarrollo y las decisiones del proyecto corresponden al equipo de trabajo.
+1. Identificación de una problemática.
+2. Definición de una propuesta de solución.
+3. Diseño conceptual y mecánico.
+4. Selección e integración de componentes.
+5. Desarrollo del prototipo.
+6. Documentación y presentación del proyecto.
+
+### Información general
+
+| CATEGORÍA | INFORMACIÓN |
+|:---|:---|
+| Nombre | MEKO |
+| Tipo | Robot interactivo |
+| Área | Robótica |
+| Enfoque | Interacción humano-robot |
+| Evento | Expo IBERO · Otoño 2026 |
+| Asignatura | Proyecto de Ingeniería I |
+| Nivel de complejidad | Hard Mode |
 
 ---
 
-## 📜 11 / LICENSE
+# 12 / EQUIPO DE DESARROLLO
 
-Este repositorio se encuentra publicado bajo la **Licencia MIT**.
+## The people behind MEKO
 
-Consulta el archivo [LICENSE](LICENSE) para conocer los términos y condiciones correspondientes.
+Detrás de MEKO existe un equipo de estudiantes que comparte el interés por la ingeniería, la innovación y el desarrollo de soluciones tecnológicas.
+
+El proyecto es resultado de un proceso colaborativo que integra investigación, diseño, desarrollo y documentación.
+
+### TEAM MEMBERS
+
+| INTEGRANTE |
+|:---|
+| Daniela Toríz García |
+| Abril Pérez Martínez |
+| Andrés Mejía Gutiérrez |
+
+**Proyecto académico desarrollado para Expo IBERO · Otoño 2026.**
+
+---
+
+# 13 / USO DE HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL
+
+## AI-Assisted Documentation
+
+Como parte del proceso de documentación se utilizaron herramientas de inteligencia artificial como apoyo para:
+
+- Organización y estructuración de la documentación.
+- Revisión de redacción y claridad de los contenidos.
+- Apoyo en la elaboración del archivo README.
+- Consulta y resolución de dudas relacionadas con la presentación técnica del proyecto.
+
+La conceptualización, las decisiones de diseño y el desarrollo del proyecto corresponden al equipo de trabajo.
+
+---
+
+# 14 / LICENCIA Y USO
+
+Este repositorio incluye un archivo `LICENSE` que establece las condiciones aplicables al uso, modificación y distribución del material publicado.
+
+Para conocer los términos específicos, consulta el archivo [LICENSE](LICENSE).
 
 ---
 
@@ -295,20 +448,24 @@ Consulta el archivo [LICENSE](LICENSE) para conocer los términos y condiciones 
 
 <br>
 
-# M E K O
+# ✦ M E K O ✦
 
 ### SENSE THE TOUCH. EXPRESS THE CONNECTION.
 
-**A different way to experience human-robot interaction.**
+**Engineering meets interaction.**
 
 <br>
 
-![Robotics](https://img.shields.io/badge/MADE_WITH-CREATIVITY-8B5CF6?style=flat-square)
-![Engineering](https://img.shields.io/badge/POWERED_BY-ENGINEERING-06B6D4?style=flat-square)
-![Innovation](https://img.shields.io/badge/DRIVEN_BY-INNOVATION-EC4899?style=flat-square)
+Un proyecto que explora nuevas formas de conectar a las personas con la tecnología.
 
 <br>
 
-*Expo IBERO · Otoño 2026*
+![Robotics](https://img.shields.io/badge/BUILT_WITH-CREATIVITY-8B5CF6?style=flat-square)
+![Engineering](https://img.shields.io/badge/DRIVEN_BY-ENGINEERING-06B6D4?style=flat-square)
+![Innovation](https://img.shields.io/badge/INSPIRED_BY-INNOVATION-EC4899?style=flat-square)
+
+<br>
+
+**MEKO · EXPO IBERO 2026**
 
 </div>
